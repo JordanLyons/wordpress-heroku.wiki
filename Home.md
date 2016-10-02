@@ -1,0 +1,1 @@
+Going to try a local install of Wordpress on WAMP then push to Heroku: http://www.wpbeginner.com/wp-tutorials/how-to-install-wordpress-on-your-windows-computer-using-wamp/
